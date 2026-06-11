@@ -1,0 +1,8 @@
+interface:
+  display_name: "ScreenMarket ASO Screenshots"
+  short_description: "Create App Store screenshot assets."
+  brand_color: "#2f80ed"
+  default_prompt: "Use $screenmarket-aso-screenshots to generate App Store screenshot plans and PNG assets from my PRD and app screenshots."
+
+policy:
+  allow_implicit_invocation: true

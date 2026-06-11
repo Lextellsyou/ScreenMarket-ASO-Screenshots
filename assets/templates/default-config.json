@@ -1,0 +1,21 @@
+{
+  "appName": "ScreenMarket Demo",
+  "width": 1284,
+  "height": 2778,
+  "themeColor": "#2f80ed",
+  "frameColor": "black",
+  "items": [
+    {
+      "headline": "跟踪你的成长",
+      "subheadline": "查看你的进步",
+      "screenshotPath": "",
+      "outputName": "01-growth.png"
+    },
+    {
+      "headline": "AI 扫描",
+      "subheadline": "文字提取，格式转换",
+      "screenshotPath": "",
+      "outputName": "02-ai-scan.png"
+    }
+  ]
+}
